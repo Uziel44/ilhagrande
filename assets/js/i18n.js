@@ -63,7 +63,7 @@
       "alt.split2": "Trilheiros em uma trilha na floresta de Ilha Grande",
       "split.k2": "Na montanha",
       "split.title2": "Trilha Pico do Papagaio",
-      "split.t2": "Caminhada noturna, subidas ao amanhecer.",
+      "split.t2": "Trekking noturno, subidas ao amanhecer.",
       "split.c2": "Uma trilha",
       "glow.k": "Não é necessário ter experiência para participar",
       "glow.h": "Tour de bioluminescência em canoa havaiana",
