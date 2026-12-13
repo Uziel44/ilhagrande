@@ -771,7 +771,7 @@ ul { margin: 0; padding: 0; list-style: none; }
   flex-direction: column;
   gap: 10px;
   padding-bottom: 10px;
-  animation: tour-up 40s linear infinite;
+  animation: tour-up 55s linear infinite;
 }
 .tour__track--down { animation-name: tour-down; }
 .tour__track img {
