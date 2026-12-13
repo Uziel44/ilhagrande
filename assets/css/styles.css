@@ -375,10 +375,10 @@ ul { margin: 0; padding: 0; list-style: none; }
 @media (min-width: 769px) {
   .hero__media {
     background-image:
-      linear-gradient(to right, rgba(5,7,11,.7) 0%, rgba(5,7,11,.35) 40%, rgba(5,7,11,0) 65%),
-      linear-gradient(to top, rgba(5,7,11,.7) 0%, rgba(5,7,11,.15) 50%, rgba(5,7,11,0) 100%),
-      url("../img/backgrounds/bg-reviews.jpg");
-    background-position: center 35%;
+      linear-gradient(to right, rgba(5,7,11,.7) 0%, rgba(5,7,11,.4) 40%, rgba(5,7,11,0) 62%),
+      linear-gradient(to top, rgba(5,7,11,.55) 0%, rgba(5,7,11,0) 50%),
+      url("../img/backgrounds/bg-hero-summit.jpg");
+    background-position: center 26%;
   }
 }
 
@@ -455,6 +455,12 @@ ul { margin: 0; padding: 0; list-style: none; }
   border-radius: var(--radius-lg);
   background: var(--mist);
 }
+
+/* Pase de fotos: apiladas en el mismo lugar, solo se ve la activa */
+.about__photo[data-slides] { display: grid; }
+.about__photo[data-slides] img { grid-area: 1 / 1; opacity: 0; transition: opacity 1s ease; }
+.about__photo[data-slides] img.is-active { opacity: 1; }
+@media (prefers-reduced-motion: reduce) { .about__photo[data-slides] img { transition: none; } }
 
 .about__body p { color: var(--ink-soft); }
 .about__body .lead { color: var(--ink); }
@@ -1250,7 +1256,7 @@ ul { margin: 0; padding: 0; list-style: none; }
   width: max-content;
   gap: 16px;
   padding-right: 16px;
-  animation: hcar-left 70s linear infinite;
+  animation: hcar-left 100s linear infinite;
 }
 .hcar__track--down { animation-name: hcar-right; }
 .hcar__col:hover .hcar__track { animation-play-state: paused; }

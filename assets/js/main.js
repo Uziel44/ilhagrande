@@ -167,4 +167,20 @@
     });
   });
 
+
+  /* ------------------------------------------------------------------------
+     6. PASE DE FOTOS
+     [data-slides="7000"] alterna sus imágenes cada tantos milisegundos.
+     ------------------------------------------------------------------------ */
+  document.querySelectorAll("[data-slides]").forEach(function (box) {
+    const photos = box.querySelectorAll("img");
+    let current = 0;
+    if (photos.length < 2) return;
+    setInterval(function () {
+      photos[current].classList.remove("is-active");
+      current = (current + 1) % photos.length;
+      photos[current].classList.add("is-active");
+    }, Number(box.dataset.slides));
+  });
+
 })();
