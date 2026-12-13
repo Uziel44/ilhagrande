@@ -149,4 +149,22 @@
   const year = document.getElementById("year");
   if (year) year.textContent = new Date().getFullYear();
 
+
+  /* ------------------------------------------------------------------------
+     5. VIDEOS EN SERIE
+     Un <video data-playlist="a.mp4,b.mp4"> reproduce uno tras otro y vuelve
+     a empezar. Sin JS se repite el primero (atributo loop).
+     ------------------------------------------------------------------------ */
+  document.querySelectorAll("video[data-playlist]").forEach(function (video) {
+    const list = video.dataset.playlist.split(",");
+    let current = 0;
+    video.loop = false;
+    video.addEventListener("ended", function () {
+      current = (current + 1) % list.length;
+      video.removeAttribute("poster");
+      video.src = list[current];
+      video.play().catch(function () { /* el navegador bloqueó la reproducción */ });
+    });
+  });
+
 })();
