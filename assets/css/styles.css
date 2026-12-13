@@ -366,7 +366,7 @@ ul { margin: 0; padding: 0; list-style: none; }
   /* COMENTARIO REEMPLAZO: cambiá la ruta de la foto de fondo del hero */
   background-image:
     linear-gradient(to top, rgba(5,7,11,.85) 8%, rgba(10,26,36,.45) 50%, rgba(10,26,36,.1) 100%),
-    url("../img/backgrounds/bg-hero.jpg");
+    url("../img/backgrounds/bg-hero-31-giro-mobile.jpg");
   background-size: cover;
   background-position: center top;
 }
