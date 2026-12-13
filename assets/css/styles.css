@@ -377,8 +377,9 @@ ul { margin: 0; padding: 0; list-style: none; }
     background-image:
       linear-gradient(to right, rgba(5,7,11,.7) 0%, rgba(5,7,11,.4) 40%, rgba(5,7,11,0) 62%),
       linear-gradient(to top, rgba(5,7,11,.55) 0%, rgba(5,7,11,0) 50%),
-      url("../img/backgrounds/bg-hero-rest.jpg");
-    background-position: right center;
+      url("../img/backgrounds/bg-hero-31-giro.jpg");
+    /* La cabeza esta en el centro de la imagen; 136px la alinea con "Info" del menu */
+    background-position: center, center, calc(50% + 136px) center;
   }
 }
 
